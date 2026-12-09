@@ -1,0 +1,30 @@
+name: Apply recipes
+
+# 엄마한테 받아 적은 레시피 JSON 을 운영 Firestore 에 넣는다 (손으로 실행).
+# gh workflow run apply-recipes.yml -f file=scripts/data/<파일>.json
+# 이미 내용이 있는 레시피는 덮어쓰지 않는다.
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "레시피 JSON 경로"
+        required: true
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Apply
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FILE: ${{ inputs.file }}
+        run: node scripts/apply-recipes.mjs "$FILE"

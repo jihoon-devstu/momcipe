@@ -1,0 +1,147 @@
+[
+  {
+    "id": "dakdoritang",
+    "name": "닭도리탕",
+    "category": "yori",
+    "ingredients": [
+      { "key": "chicken", "name": "닭고기", "option": "볶음탕용", "amount": "1", "unit": "마리" },
+      { "key": "salt", "name": "굵은소금", "amount": "1", "unit": "줌", "note": "데칠 때" },
+      { "key": "potato", "name": "감자", "amount": "2", "unit": "개" },
+      { "key": "green-onion", "name": "대파", "amount": "2~3", "unit": "대" },
+      { "key": "onion", "name": "양파", "amount": "1", "unit": "개", "note": "먹기 직전에" },
+      { "key": "soju", "name": "소주", "amount": "1", "unit": "컵" },
+      { "key": "minced-garlic", "name": "다진마늘", "amount": "3", "unit": "칸", "note": "마늘 큐브" },
+      { "key": "gochugaru", "name": "고춧가루", "amount": "2", "unit": "큰술" },
+      { "key": "gochujang", "name": "고추장", "amount": "2", "unit": "큰술" },
+      { "key": "corn-syrup", "name": "물엿", "amount": "2", "unit": "큰술" },
+      { "key": "soy-jin", "name": "진간장", "amount": "", "unit": "넉넉히", "note": "콸콸콸콸" },
+      { "key": "sugar", "name": "설탕", "amount": "1", "unit": "큰술" }
+    ],
+    "sauceSteps": [],
+    "prepSteps": [
+      "닭이 잠길 만큼 물을 받고 굵은소금을 한 주먹 뿌려서 팔팔 끓인다.",
+      "팔팔 끓고 나면 닭을 꺼내서 물에 깨끗이 씻는다. (불순물 떼어내기)"
+    ],
+    "cookSteps": [
+      "닭에 소주 한 컵 두르고, 마늘 큐브 3칸, 고춧가루 2숟갈, 고추장 2숟갈, 물엿 2숟갈, 진간장 콸콸콸콸, 설탕 1스푼을 넣는다.",
+      "감자 2알을 넣는다.",
+      "대파 2~3대를 넣는다.",
+      "먹기 직전에 양파 1개를 넣는다."
+    ]
+  },
+  {
+    "id": "gyeran-guk",
+    "name": "계란탕",
+    "category": "guk",
+    "intro": "계란국. 물 250ml 기준",
+    "ingredients": [
+      { "key": "water", "name": "물", "amount": "250", "unit": "ml" },
+      { "key": "custom:코인육수", "name": "코인육수", "amount": "1", "unit": "알" },
+      { "key": "custom:어간장", "name": "어간장", "amount": "1/2", "unit": "큰술" },
+      { "key": "egg", "name": "계란", "amount": "2", "unit": "개" },
+      { "key": "green-onion", "name": "대파", "amount": "", "unit": "약간" }
+    ],
+    "sauceSteps": [],
+    "prepSteps": [],
+    "cookSteps": [
+      "물 250ml에 코인육수 1알, 어간장 반 스푼을 넣고 끓인다.",
+      "끓으면 계란 2알을 풀어 넣고 대파를 넣는다."
+    ]
+  },
+  {
+    "id": "sundubu-jjigae",
+    "name": "순두부찌개",
+    "category": "jjigae",
+    "servings": "1~2인분",
+    "ingredients": [
+      { "key": "custom:순두부찌개 양념", "name": "순두부찌개 양념", "amount": "", "unit": "적당량" },
+      { "key": "water", "name": "물", "amount": "150", "unit": "ml", "note": "1끼 150ml, 2끼 250ml" },
+      { "key": "shrimp", "name": "새우", "amount": "", "unit": "적당량" },
+      { "key": "soft-tofu", "name": "순두부", "amount": "1", "unit": "봉지" },
+      { "key": "onion", "name": "양파", "amount": "", "unit": "약간" },
+      { "key": "green-onion", "name": "대파", "amount": "", "unit": "약간" },
+      { "key": "egg", "name": "계란", "amount": "1", "unit": "개" }
+    ],
+    "sauceSteps": [],
+    "prepSteps": [],
+    "cookSteps": [
+      "양념에 물을 넣고 끓인다. (1끼는 150ml, 2끼는 250ml)",
+      "새우를 넣고 끓인다.",
+      "끓으면 두부, 양파 쪼끔, 대파 쪼끔을 넣는다.",
+      "다시 끓으면 계란 한 알을 넣는다."
+    ]
+  },
+  {
+    "id": "bugeoguk",
+    "name": "북어국",
+    "category": "guk",
+    "ingredients": [
+      { "key": "bugeo", "name": "북어채", "amount": "1", "unit": "줌" },
+      { "key": "radish", "name": "무", "amount": "", "unit": "적당량" },
+      { "key": "perilla-oil", "name": "들기름", "amount": "", "unit": "적당량", "note": "냉장고에 있는 것" },
+      { "key": "water", "name": "물", "amount": "", "unit": "적당량" },
+      { "key": "custom:코인육수", "name": "코인육수", "amount": "1", "unit": "알" },
+      { "key": "minced-garlic", "name": "다진마늘", "amount": "1", "unit": "칸", "note": "마늘 큐브" },
+      { "key": "salt", "name": "소금", "amount": "3", "unit": "큰술", "note": "일반 소금, 3스푼쯤" },
+      { "key": "green-onion", "name": "대파", "amount": "", "unit": "약간" },
+      { "key": "egg", "name": "계란", "amount": "", "unit": "적당량" }
+    ],
+    "sauceSteps": [],
+    "prepSteps": [
+      "무는 씻고 나서 필러로 껍질을 벗기고 자른다.",
+      "북어채 한 줌을 꺼내서 씻은 다음 가위로 자른다."
+    ],
+    "cookSteps": [
+      "냄비에 넣고 냉장고에 있는 들기름을 넣고 볶는다.",
+      "물을 넣고 센 불에서 5분 이상 끓인다.",
+      "코인육수 1개, 마늘 큐브 1개, 일반 소금 3스푼쯤 넣는다.",
+      "끓고 나면 약한 불로 줄이고 대파와 계란을 풀어서 넣는다."
+    ]
+  },
+  {
+    "id": "kimchi-bokkeumbap",
+    "name": "김치볶음밥",
+    "category": "yori",
+    "ingredients": [
+      { "key": "kimchi", "name": "김치", "amount": "", "unit": "적당량", "cut": "송송썰기" },
+      { "key": "custom:참치캔", "name": "참치캔", "amount": "1", "unit": "개", "note": "기름까지 쓴다" },
+      { "key": "custom:밥", "name": "밥", "amount": "1", "unit": "공기" },
+      { "key": "sugar", "name": "설탕", "amount": "1", "unit": "큰술" },
+      { "key": "sesame-oil", "name": "참기름", "amount": "", "unit": "약간" }
+    ],
+    "sauceSteps": [],
+    "prepSteps": ["김치를 쫑쫑 자른다."],
+    "cookSteps": [
+      "참치 기름을 프라이팬에 넣고 김치와 같이 볶는다.",
+      "설탕 1스푼을 넣는다.",
+      "밥을 넣고 볶는다.",
+      "마지막에 참기름을 두른다."
+    ]
+  },
+  {
+    "id": "tteokguk",
+    "name": "떡국 · 떡만두국",
+    "category": "guk",
+    "intro": "물 300ml 기준",
+    "ingredients": [
+      { "key": "water", "name": "물", "amount": "300", "unit": "ml" },
+      { "key": "custom:코인육수", "name": "코인육수", "amount": "1", "unit": "알" },
+      { "key": "minced-garlic", "name": "마늘", "amount": "1/4", "unit": "개" },
+      { "key": "custom:어간장", "name": "어간장", "amount": "1/2", "unit": "큰술" },
+      { "key": "dumpling", "name": "만두", "amount": "", "unit": "적당량" },
+      { "key": "rice-cake", "name": "떡국떡", "amount": "", "unit": "적당량" },
+      { "key": "green-onion", "name": "대파", "amount": "", "unit": "약간", "cut": "송송썰기" },
+      { "key": "egg", "name": "계란", "amount": "", "unit": "적당량" },
+      { "key": "custom:김", "name": "김", "amount": "", "unit": "약간", "note": "부숴서" }
+    ],
+    "sauceSteps": [],
+    "prepSteps": [],
+    "cookSteps": [
+      "물 300ml에 코인육수 1알, 마늘 4분의 1개, 어간장 반 스푼을 넣고 끓인다.",
+      "팔팔 끓으면 만두를 넣고 3분쯤 있다가 떡을 같이 넣는다.",
+      "6~7분 끓인다.",
+      "떡이 익으면 대파를 썰어 넣고 계란을 풀어서 넣는다.",
+      "김을 부숴서 넣는다."
+    ]
+  }
+]
